@@ -5,13 +5,21 @@ Welcome to the Digital Soldering Station v3.0 VFD  wiki!
 
 f
 60 26
+
 510 340
+
 
 t 
  50-50
+
 200-180
+
 250-230
+
 300-295
+
 350-360
+
 400-450
-420-470]
+
+420-470
